@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "知乎专栏隐藏侧边栏",
+  "version": "1.1.0",
+  "description": "隐藏知乎专栏文章页的右侧作者栏，让正文扩展至原双栏总宽度。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://zhuanlan.zhihu.com/p/*"
+      ],
+      "css": [
+        "hide-sidebar.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
